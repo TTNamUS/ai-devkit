@@ -1,4 +1,4 @@
-Please review `docs/ai/requirements/feature-{name}.md` and the project-level template `docs/ai/requirements/README.md` to ensure structure and content alignment. Summarize:
+Please review `.github/docs/requirements/feature-{name}.md` and the project-level template `.github/docs/requirements/README.md` to ensure structure and content alignment. Summarize:
 - Core problem statement and affected users
 - Goals, non-goals, and success criteria
 - Primary user stories & critical flows

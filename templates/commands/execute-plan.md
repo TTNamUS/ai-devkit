@@ -6,14 +6,14 @@ Help me work through a feature plan one task at a time.
 Ask me for:
 - Feature name (kebab-case, e.g., `user-authentication`)
 - Brief feature/branch description
-- Relevant planning doc path (default `docs/ai/planning/feature-{name}.md`)
+- Relevant planning doc path (default `.github/docs/planning/feature-{name}.md`)
 - Any supporting design/implementation docs (design, requirements, implementation)
 - Current branch and latest diff summary (`git status -sb`, `git diff --stat`)
 
 ## Step 2: Load the Plan
 - Request the planning doc contents or offer commands like:
   ```bash
-  cat docs/ai/planning/feature-<name>.md
+  cat .github/docs/planning/feature-<name>.md
   ```
 - Parse sections that represent task lists (look for headings + checkboxes `[ ]`, `[x]`).
 - Build an ordered queue of tasks grouped by section (e.g., Foundation, Core Features, Testing).
@@ -59,7 +59,7 @@ Produce a summary table:
 
 ## Step 8: Next Actions
 Remind the user to:
-- Update `docs/ai/planning/feature-{name}.md` with the new statuses
+- Update `.github/docs/planning/feature-{name}.md` with the new statuses
 - Sync related docs (requirements/design/implementation/testing) if decisions changed
 - Run `/check-implementation` to validate changes against design docs
 - Run `/writing-test` to produce unit/integration tests targeting 100% coverage

@@ -33,7 +33,7 @@ Guide me through creating a structured understanding of a code entry point and s
 
 ## Step 6: Create Documentation
 - Normalize entry point name to kebab-case (`calculateTotalPrice` → `calculate-total-price`)
-- Create `docs/ai/implementation/knowledge-{name}.md` using the headings implied in Step 5 (Overview, Implementation Details, Dependencies, Visual Diagrams, Additional Insights, Metadata, Next Steps)
+- Create `.github/docs/implementation/knowledge-{name}.md` using the headings implied in Step 5 (Overview, Implementation Details, Dependencies, Visual Diagrams, Additional Insights, Metadata, Next Steps)
 - Populate sections with findings, diagrams, and metadata (analysis date, depth, files touched)
 - Include mermaid diagrams when they clarify flows or relationships
 

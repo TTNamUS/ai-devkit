@@ -1,4 +1,4 @@
-Compare the current implementation with the design in docs/ai/design/ and requirements in docs/ai/requirements/. Please follow this structured review:
+Compare the current implementation with the design in .github/docs/design/ and requirements in .github/docs/requirements/. Please follow this structured review:
 
 1. Ask me for:
    - Feature/branch description

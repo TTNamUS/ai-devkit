@@ -8,7 +8,7 @@ Ask me for:
 - Tasks completed since last update
 - Any new tasks discovered
 - Current blockers or risks
-- Relevant planning docs (e.g., `docs/ai/planning/feature-{name}.md`)
+- Relevant planning docs (e.g., `.github/docs/planning/feature-{name}.md`)
 
 ## Step 2: Review Planning Doc
 If a planning doc exists:

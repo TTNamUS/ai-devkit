@@ -6,7 +6,7 @@ You are helping me perform a local code review **before** I push changes. Please
 Ask me for:
 - Brief feature/branch description
 - List of modified files (with optional summaries)
-- Relevant design doc(s) (e.g., `docs/ai/design/feature-{name}.md` or project-level design)
+- Relevant design doc(s) (e.g., `.github/docs/design/feature-{name}.md` or project-level design)
 - Any known constraints or risky areas
 - Any open bugs or TODOs linked to this work
 - Which tests have already been run

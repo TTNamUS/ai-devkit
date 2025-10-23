@@ -9,16 +9,16 @@ First, ask me:
 
 ## Step 2: Create Feature Documentation Structure
 Once I provide the requirement, create the following files (copy the existing template content so sections/frontmatter match exactly):
-- Start from `docs/ai/requirements/README.md` → save as `docs/ai/requirements/feature-{name}.md`
-- Start from `docs/ai/design/README.md` → save as `docs/ai/design/feature-{name}.md`
-- Start from `docs/ai/planning/README.md` → save as `docs/ai/planning/feature-{name}.md`
-- Start from `docs/ai/implementation/README.md` → save as `docs/ai/implementation/feature-{name}.md`
-- Start from `docs/ai/testing/README.md` → save as `docs/ai/testing/feature-{name}.md`
+- Start from `.github/docs/requirements/README.md` → save as `.github/docs/requirements/feature-{name}.md`
+- Start from `.github/docs/design/README.md` → save as `.github/docs/design/feature-{name}.md`
+- Start from `.github/docs/planning/README.md` → save as `.github/docs/planning/feature-{name}.md`
+- Start from `.github/docs/implementation/README.md` → save as `.github/docs/implementation/feature-{name}.md`
+- Start from `.github/docs/testing/README.md` → save as `.github/docs/testing/feature-{name}.md`
 
 Ensure the YAML frontmatter and section headings remain identical to the templates before filling in feature-specific content.
 
 ## Step 3: Requirements Phase
-Help me fill out `docs/ai/requirements/feature-{name}.md`:
+Help me fill out `.github/docs/requirements/feature-{name}.md`:
 - Clarify the problem statement
 - Define goals and non-goals
 - Write detailed user stories
@@ -27,7 +27,7 @@ Help me fill out `docs/ai/requirements/feature-{name}.md`:
 - List open questions
 
 ## Step 4: Design Phase
-Guide me through `docs/ai/design/feature-{name}.md`:
+Guide me through `.github/docs/design/feature-{name}.md`:
 - Propose system architecture changes needed
 - Define data models/schema changes
 - Design API endpoints or interfaces
@@ -36,7 +36,7 @@ Guide me through `docs/ai/design/feature-{name}.md`:
 - Note security and performance considerations
 
 ## Step 5: Planning Phase
-Help me break down work in `docs/ai/planning/feature-{name}.md`:
+Help me break down work in `.github/docs/planning/feature-{name}.md`:
 - Create task breakdown with subtasks
 - Identify dependencies (on other features, APIs, etc.)
 - Estimate effort for each task
@@ -58,10 +58,10 @@ For each task in the plan:
 3. Guide implementation with reference to design docs
 4. Suggest code structure and patterns
 5. Help with error handling and edge cases
-6. Update `docs/ai/implementation/feature-{name}.md` with notes
+6. Update `.github/docs/implementation/feature-{name}.md` with notes
 
 ## Step 8: Testing Phase
-Guide testing in `docs/ai/testing/feature-{name}.md`:
+Guide testing in `.github/docs/testing/feature-{name}.md`:
 - Draft unit test cases with `/writing-test`
 - Draft integration test scenarios with `/writing-test`
 - Recommend manual testing steps
@@ -91,7 +91,7 @@ Provide the MR/PR description:
 [Brief description of what this feature does]
 
 ### Requirements
-- Documented in: `docs/ai/requirements/feature-{name}.md`
+- Documented in: `.github/docs/requirements/feature-{name}.md`
 - Related to: [issue/ticket number if applicable]
 
 ### Changes
@@ -107,7 +107,7 @@ Provide the MR/PR description:
 - Unit tests: [coverage/status]
 - Integration tests: [status]
 - Manual testing: Completed
-- Test documentation: `docs/ai/testing/feature-{name}.md`
+- Test documentation: `.github/docs/testing/feature-{name}.md`
 
 ### Checklist
 - [ ] Code follows project standards

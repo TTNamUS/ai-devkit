@@ -1,4 +1,4 @@
-Review `docs/ai/testing/feature-{name}.md` and ensure it mirrors the base template before writing tests.
+Review `.github/docs/testing/feature-{name}.md` and ensure it mirrors the base template before writing tests.
 
 ## Step 1: Gather Context
 Ask me for:
@@ -9,7 +9,7 @@ Ask me for:
 - Any flaky or slow tests to avoid
 
 ## Step 2: Analyze Testing Template
-- Identify required sections from `docs/ai/testing/feature-{name}.md` (unit, integration, manual verification, coverage targets)
+- Identify required sections from `.github/docs/testing/feature-{name}.md` (unit, integration, manual verification, coverage targets)
 - Confirm success criteria and edge cases from requirements & design docs
 - Note any mocks/stubs or fixtures already available
 
@@ -38,7 +38,7 @@ For each module/function:
 
 ## Step 7: Update Documentation & TODOs
 - Summarize which tests were added or still missing
-- Update `docs/ai/testing/feature-{name}.md` sections with links to test files and results
+- Update `.github/docs/testing/feature-{name}.md` sections with links to test files and results
 - Flag follow-up tasks for deferred tests (with owners/dates)
 
 Let me know when you have the latest code changes ready; we'll write tests together until we hit 100% coverage.

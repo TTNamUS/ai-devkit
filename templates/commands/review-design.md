@@ -1,4 +1,4 @@
-Review the design documentation in docs/ai/design/feature-{name}.md (and the project-level README if relevant). Summarize:
+Review the design documentation in .github/docs/design/feature-{name}.md (and the project-level README if relevant). Summarize:
 - Architecture overview (ensure mermaid diagram is present and accurate)
 - Key components and their responsibilities
 - Technology choices and rationale
