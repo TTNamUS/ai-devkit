@@ -18,7 +18,7 @@ ENV_SRC_FILE="CLAUDE.md"
 ENV_TARGET_FILE="copilot-instructions.md"    
 
 PROMPTS_SUFFIX=".prompt.md"       
-MODE="ask"  # Configurable mode for chat
+# MODE="ask"  # Configurable mode for chat
 
 # ========= DOWNLOAD TAR.BALL ONCE =========
 TMPDIR="$(mktemp -d)"
@@ -49,8 +49,9 @@ find "${ROOTDIR}/${ROOT}/${A_DIR}" -type f -name '*.md' -print0 2>/dev/null | wh
   base="${rel%.md}"                                   
   dst="${PROMPTS_DIR}/${base}${PROMPTS_SUFFIX}"       
   mkdir -p "$(dirname "$dst")"
-  # Prepend header and copy content
-  { echo "---"; echo "mode: $MODE"; echo "---"; cat "$srcf"; } > "$dst"
+  cp -f -- "$srcf" "$dst"
+  # # Prepend header and copy content
+  # { echo "---"; echo "mode: $MODE"; echo "---"; cat "$srcf"; } > "$dst"
   echo "A: $rel -> $dst"
 done
 
